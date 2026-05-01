@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        var choice = prompt("Perimeter calculator \n1 Perimeter of rectangle \n2 Perimeter of circle \n3 Perimeter of square \n4 Perimeter of triangle")
+
+        if (choice == "1") {
+            var l = prompt("enter length")
+            var b = prompt("enter breadth")
+            var sol = (Number(l) + Number(b))*2
+            alert("Perimeter of rectangle is " + sol)
+        }
+        if (choice == "2") {
+            var r = prompt("enter radius")
+            var sol = 3.14 * Number(r) * 2
+            alert("Perimeter of circle is " + sol)
+        }
+        if (choice == "3") {
+            var s = prompt("enter side")
+            var sol = Number(s) * 4
+            alert("Perimeter of square is " + sol)
+        }
+        if (choice == "4") {
+            var side1 = prompt("enter first side")
+            var side2 = prompt("enter second side")
+            var side3 = prompt("enter third side")
+            var sol = (Number(side1) + Number(side2)) + Number(side3)
+            alert("Perimeter of triangle is " + sol)
+        }
+    </script>
+</body>
+
+</html>
